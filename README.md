@@ -19,9 +19,9 @@ Python · C++ · TypeScript · React · FastAPI · PostgreSQL
 *Auto-updated every 6 hours via GitHub Actions*
 
 <!--START_SECTION:iss-->
-**ISS (ZARYA)** — Lat: 35.9°S, Lon: 106.7°E — Alt: 432 km — Vel: 7.65 km/s
+**ISS (ZARYA)** — Lat: 25.1°S, Lon: 151.9°W — Alt: 420 km — Vel: 7.66 km/s
 
-<sub>Last sync: 2026-12-26 12:46 UTC · propagated with SGP4 from live Celestrak TLE, same approach as [ORBIS](https://github.com/SSPlaucode/orbis)</sub>
+<sub>Last sync: 2026-12-26 21:38 UTC · propagated with SGP4 from live Celestrak TLE, same approach as [ORBIS](https://github.com/SSPlaucode/orbis)</sub>
 <!--END_SECTION:iss-->
 
 ## Links
